@@ -3,13 +3,13 @@
 A 60.4 s spectrum visualizer cut over 15 of the 16 reference GIFs. The bars take their colours
 from the clip on screen and switch with every cut.
 
-Outputs (`ai-editor/done/`):
+Outputs (repo root, next to the other `khanustay_*.mp4` edits; `ai-editor/done/` is gitignored):
 
 | File | Shape |
 |---|---|
-| `draft-v1_native.mp4` | 4:3, 1440x1080 (the GIFs' own shape) |
-| `draft-v1_wide.mp4` | 16:9, 1920x1080 |
-| `draft-v1_vertical.mp4` | 9:16, 1080x1920 |
+| `khanustay_visualizer_native.mp4` | 4:3, 1440x1080 (the GIFs' own shape) |
+| `khanustay_visualizer_wide.mp4` | 16:9, 1920x1080 |
+| `khanustay_visualizer_vertical.mp4` | 9:16, 1080x1920 |
 
 ## How it's built
 
